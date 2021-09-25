@@ -1,0 +1,48 @@
+# Diseño
+
+A continuación, si describe brevemente cada uno de los elementos de diseño.
+
+## Requisitos
+
+## Diseño de Componentes
+
+### Componentes
+Se decidió dividir el sistema en los siguientes componentes:
+- Microservicio Products: Servicio REST encargado de manejar los datos de los productos y todas las operaciones que los involucran, excepto la búsqueda.
+- Servicio SOAP ProductSearch: Servicio SOAP que realiza la búsqueda de productos.
+- Microservicio Customers: Servicio REST encargado de manejar los datos de los clientes y todas las operaciones que los involucran.
+- Microservicio Purchases: Servicio REST encargado de manejar los datos de las compras realizadas y todas las operaciones que los involucran.
+- Microservicio Carts: Servicio REST encargado de manejar los datos de los carritos de compra y todas las operaciones que los involucran.
+- Microservicio Suppliers: Servicio REST encargado de manejar los datos de los proveedores y todas las operaciones que los involucran.
+- Microservicio Identity: Servicio REST encargado de manejar la autenticación de los usuarios.
+- Microservicio Payment: Servicio REST que simula el pago de una compra.
+- API Gateway: Único punto de entrada o "fachada" del sistema. Recibe las solicitudes de los clientes y las delega a los diferentes microservicios.
+
+### API
+En la siguiente imagen se muestra un árbol que representa la jerarquía de la API (Bioway/Diseño/Diseño de Componentes/Arbol API.png). Adicionalmente, se puede consultar el documento Bioway/Diseño/Diseño de Componentes/API.pdf para conocer la descripción de cada endpoint.
+![](https://github.com/MSCloud2130/Bioway/blob/main/Dise%C3%B1o/Dise%C3%B1o%20de%20Componentes/Arbol%20API.png?raw=true)
+
+## Diagrama de Clases
+Dado que se decidió dividir el sistema en varios microservicios, se realizó un diagrama de clases separado para cada uno de ellos. Se buscó separar responsabilidades entre las clases y estas se agruparon en paquetes, buscando lograr alta cohesión. Las clases se agruparon en paquetes de acuerdo con siguiente criterio:
+- Paquete service: Controladores REST/SOAP y clases necesarias para recibir solicitudes y enviar respuestas.
+- Paquete business: Clases de lógica de negocio.
+- Paquete persistence: Clases de los repositorios utilizados para manejar la persistencia.
+- Paquete crosscutting: Clases transversales usadas por clases de todos los demás paquetes.
+- Paquete entities: clases de entidades.
+- Paquete exceptions: clases de excepciones.
+
+### Diagrama de Clases de Microservicio Products
+Ubicación: Bioway/Diseño/Diagramas de Clases/Diagrama de Clases Microservicio Products.png
+![](https://github.com/MSCloud2130/Bioway/blob/645444f5747e8de2d618276ca9864f82882a65b4/Dise%C3%B1o/Diagramas%20de%20Clases/Diagrama%20de%20Clases%20Microservicio%20Products.png)
+
+
+## Persistencia
+Se decidió utilizar MongoDB para la persistencia del sistema. Dado que el sistema está dividido en múltiples microservicios, los datos se distribuyeron de tal manera que cada microservicio maneje sus propios datos. Por lo tanto, cada microservicio opera sobre una base de datos diferente. Por cada colección de las bases de datos, se elaboraron un JSON Schema y un archivo JSON de una entidad de ejemplo. Las bases de datos y las colecciones utilizadas son las siguientes:
+
+### Base de datos products_db
+Base de datos de microservicio products.
+
+#### Colecciones
+- product - JSON Schema en Bioway/Diseño/Persistencia/product/product_schema.json
+
+## Diagrama de Despliegue
