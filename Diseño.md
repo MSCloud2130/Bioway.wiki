@@ -47,12 +47,23 @@ Ubicación: Bioway/Diseño/Diagramas de Clases/Diagrama de Clases Microservicio 
 ## Persistencia
 Se decidió utilizar MongoDB para la persistencia del sistema. Dado que el sistema está dividido en múltiples microservicios, los datos se distribuyeron de tal manera que cada microservicio maneje sus propios datos, por lo tanto, cada microservicio opera sobre una base de datos diferente. Por cada colección de las bases de datos se elaboraron un JSON Schema y un archivo JSON de una entidad de ejemplo. Las bases de datos y las colecciones utilizadas son las siguientes:
 
+### Base de datos identity_db
+Base de datos de microservicio identity.
+
+#### Colecciones
+- identity - JSON Schema en Bioway/Diseño/Persistencia/identity/user_schema.json
+
 ### Base de datos products_db
 Base de datos de microservicio products.
 
 #### Colecciones
-- identity - JSON Schema en Bioway/Diseño/Persistencia/identity/user_schema.json
 - product - JSON Schema en Bioway/Diseño/Persistencia/product/product_schema.json
+
+
+### Base de datos suppliers_db
+Base de datos de microservicio suppliers.
+
+#### Colecciones
 - suppliers - JSON Schema en Bioway/Diseño/Persistencia/supplier/supplier_schema.json
 
 ## Diagrama de Despliegue
