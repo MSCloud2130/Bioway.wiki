@@ -90,6 +90,12 @@ Base de datos de microservicio cart.
 #### Colecciones
 - cart- JSON Schema en Bioway/Diseño/Persistencia/cart/cart_schema.json
 
+### Base de datos products_soap_db
+Base de datos de servicio SOAP ProductSearch.
+
+#### Colecciones
+- product - JSON Schema en Bioway/Diseño/Persistencia/ProductSearch/product_schema.json
+
 ### Base de datos customers
 Base de datos de servicio customers.
 
