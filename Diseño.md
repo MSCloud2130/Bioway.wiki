@@ -80,6 +80,12 @@ Base de datos de microservicio suppliers.
 #### Colecciones
 - suppliers - JSON Schema en Bioway/Diseño/Persistencia/supplier/supplier_schema.json
 
+### Base de datos cart_db
+Base de datos de microservicio cart.
+
+#### Colecciones
+- cart- JSON Schema en Bioway/Diseño/Persistencia/cart/cart_schema.json
+
 ## Diagrama de Componentes
 Ubicación: Bioway/Diseño/Diagrama de Componentes/Diagrama de Componentes.png
 ![](https://github.com/MSCloud2130/Bioway/blob/cee1cf076fe5af85b3f3acf896728decaa1c41cc/Dise%C3%B1o/Dise%C3%B1o%20de%20Componentes/Diagrama%20de%20Componentes.png)
