@@ -90,11 +90,17 @@ Base de datos de microservicio cart.
 #### Colecciones
 - cart- JSON Schema en Bioway/Diseño/Persistencia/cart/cart_schema.json
 
-### Base de datos products_soap_db
-Base de datos de servicio SOAP ProductSearch.
+### Base de datos customers
+Base de datos de servicio customers.
 
 #### Colecciones
-- product - JSON Schema en Bioway/Diseño/Persistencia/ProductSearch/product_schema.json
+- product - JSON Schema en Bioway/Diseño/Persistencia/customers/customer_schema.json
+
+### Base de datos payments
+Base de datos de servicio payments.
+
+#### Colecciones
+- product - JSON Schema en Bioway/Diseño/Persistencia/payments/payment_schema.json
 
 ## Diagrama de Componentes
 Ubicación: Bioway/Diseño/Diagrama de Componentes/Diagrama de Componentes.png
