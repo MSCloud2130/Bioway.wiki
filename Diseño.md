@@ -7,7 +7,7 @@ A continuación, si describe brevemente cada uno de los elementos de diseño.
 ## Diseño de Componentes
 
 ### Componentes
-Se decidió dividir el sistema en los siguientes componentes:
+Se dividió el sistema en los siguientes componentes:
 - Microservicio Products: Servicio REST encargado de manejar los datos de los productos y todas las operaciones que los involucran, excepto la búsqueda.
 - Servicio SOAP ProductSearch: Servicio SOAP que realiza la búsqueda de productos.
 - Microservicio Customers: Servicio REST encargado de manejar los datos de los clientes y todas las operaciones que los involucran.
@@ -23,7 +23,7 @@ En la siguiente imagen se muestra un árbol que representa la jerarquía de la A
 ![](https://github.com/MSCloud2130/Bioway/blob/main/Dise%C3%B1o/Dise%C3%B1o%20de%20Componentes/Arbol%20API.png?raw=true)
 
 ## Diagrama de Clases
-Dado que se decidió dividir el sistema en varios microservicios, se realizó un diagrama de clases separado para cada uno de ellos. Se buscó separar responsabilidades entre las clases y estas se agruparon en paquetes, buscando lograr alta cohesión. Las clases se agruparon en paquetes de acuerdo con siguiente criterio:
+Dado que el sistema está dividido en varios microservicios, se realizó un diagrama de clases separado para cada uno de ellos. Se buscó separar responsabilidades entre las clases y estas se agruparon en paquetes, con el objetivo de lograr alta cohesión. Las clases se agruparon en paquetes de acuerdo con siguiente criterio:
 - Paquete service: Controladores REST/SOAP y clases necesarias para recibir solicitudes y enviar respuestas.
 - Paquete business: Clases de lógica de negocio.
 - Paquete persistence: Clases de los repositorios utilizados para manejar la persistencia.
@@ -31,13 +31,23 @@ Dado que se decidió dividir el sistema en varios microservicios, se realizó un
 - Paquete entities: clases de entidades.
 - Paquete exceptions: clases de excepciones.
 
+### Diagrama de Clases de Microservicio Identity
+Ubicación: Bioway/Diseño/Diagramas de Clases/Diagrama de Clases Microservicio Identity.PNG
+![]
+(https://github.com/MSCloud2130/Bioway/blob/79b355a32b5a0e5902eaa62783a8a61e9707f49b/Dise%C3%B1o/Diagramas%20de%20Clases/Diagrama%20de%20Clases%20Microservicio%20Identity.PNG)
+
 ### Diagrama de Clases de Microservicio Products
 Ubicación: Bioway/Diseño/Diagramas de Clases/Diagrama de Clases Microservicio Products.png
 ![](https://github.com/MSCloud2130/Bioway/blob/645444f5747e8de2d618276ca9864f82882a65b4/Dise%C3%B1o/Diagramas%20de%20Clases/Diagrama%20de%20Clases%20Microservicio%20Products.png)
 
+### Diagrama de Clases de Microservicio Suppliers
+Ubicación: Bioway/Diseño/Diagramas de Clases/Diagrama de Clases Microservicio Suppliers.PNG
+![]
+(https://github.com/MSCloud2130/Bioway/blob/79b355a32b5a0e5902eaa62783a8a61e9707f49b/Dise%C3%B1o/Diagramas%20de%20Clases/Diagrama%20de%20Clases%20Microservicio%20Suppliers.PNG)
+
 
 ## Persistencia
-Se decidió utilizar MongoDB para la persistencia del sistema. Dado que el sistema está dividido en múltiples microservicios, los datos se distribuyeron de tal manera que cada microservicio maneje sus propios datos. Por lo tanto, cada microservicio opera sobre una base de datos diferente. Por cada colección de las bases de datos, se elaboraron un JSON Schema y un archivo JSON de una entidad de ejemplo. Las bases de datos y las colecciones utilizadas son las siguientes:
+Se decidió utilizar MongoDB para la persistencia del sistema. Dado que el sistema está dividido en múltiples microservicios, los datos se distribuyeron de tal manera que cada microservicio maneje sus propios datos, por lo tanto, cada microservicio opera sobre una base de datos diferente. Por cada colección de las bases de datos se elaboraron un JSON Schema y un archivo JSON de una entidad de ejemplo. Las bases de datos y las colecciones utilizadas son las siguientes:
 
 ### Base de datos products_db
 Base de datos de microservicio products.
