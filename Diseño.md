@@ -46,6 +46,10 @@ Ubicación: Bioway/Diseño/Diagramas de Clases/Diagrama de Clases Microservicio 
 Ubicación: Bioway/Diseño/Diagramas de Clases/Diagrama de Clases Microservicio Suppliers.PNG
 ![](https://github.com/MSCloud2130/Bioway/blob/79b355a32b5a0e5902eaa62783a8a61e9707f49b/Dise%C3%B1o/Diagramas%20de%20Clases/Diagrama%20de%20Clases%20Microservicio%20Suppliers.PNG)
 
+### Diagrama de Clases de Microservicio Cart
+Ubicación: Bioway/Diseño/Diagramas de Clases/Diagrama de Clases Microservicio Cart.png
+![](https://github.com/MSCloud2130/Bioway/blob/cfe2d04858e85cc09affb02edc701d95430afb2e/Dise%C3%B1o/Diagramas%20de%20Clases/Diagrama%20de%20Clases%20Mircoservicio%20Cart.png)
+
 
 ## Persistencia
 Se decidió utilizar MongoDB para la persistencia del sistema. Dado que el sistema está dividido en múltiples microservicios, los datos se distribuyeron de tal manera que cada microservicio maneje sus propios datos, por lo tanto, cada microservicio opera sobre una base de datos diferente. Por cada colección de las bases de datos se elaboraron un JSON Schema y un archivo JSON de una entidad de ejemplo. Las bases de datos y las colecciones utilizadas son las siguientes:
