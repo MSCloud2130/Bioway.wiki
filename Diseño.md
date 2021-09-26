@@ -3,7 +3,7 @@
 A continuación, si describe brevemente cada uno de los elementos de diseño.
 
 ## Requisitos
-Los requisitos se especificaron a través de historias de usuario. En total, se identificaron 19 historias de usuario, que cubren las funcionalidades de la aplicación tanto para clientes como para proveedores. Cabe mencionar que estas historias de usuario se especificaron suponiendo la existencia de un front-end hipotético, el cual no está incluido dentro del alcance del presente proyecto. La especificación de las historias de usuario se encuentra en el documento Bioway/Diseño/Historias de Usuario.pdf.
+Los requisitos se especificaron a través de historias de usuario. En total, se identificaron 19 historias de usuario, que cubren las funcionalidades de la aplicación tanto para clientes como para proveedores. Cabe mencionar que estas historias de usuario se especificaron suponiendo la existencia de un front-end hipotético, el cual no está incluido dentro del alcance del presente proyecto. La especificación de las historias de usuario se encuentra en el documento Bioway/Diseño/Requisitos/Historias de Usuario.pdf.
 
 ## Diseño de Componentes
 
@@ -20,6 +20,9 @@ Se dividió el sistema en los siguientes componentes:
 - API Gateway: Único punto de entrada o "fachada" del sistema. Recibe las solicitudes de los clientes y las delega a los diferentes microservicios.
 
 Adicionalmente, se incluyó el componente EurekaServer para el descubrimiento de servicios.
+
+Ubicación: Bioway/Diseño/Diagrama de Componentes/Diagrama de Componentes.png
+![](https://github.com/MSCloud2130/Bioway/blob/cee1cf076fe5af85b3f3acf896728decaa1c41cc/Dise%C3%B1o/Dise%C3%B1o%20de%20Componentes/Diagrama%20de%20Componentes.png)
 
 ### API
 En la siguiente imagen se muestra un árbol que representa la jerarquía de la API (Bioway/Diseño/Diseño de Componentes/Arbol API.png). Adicionalmente, se puede consultar el documento Bioway/Diseño/Diseño de Componentes/API.pdf para conocer la descripción de cada endpoint.
@@ -108,10 +111,9 @@ Base de datos de servicio payments.
 #### Colecciones
 - product - JSON Schema en Bioway/Diseño/Persistencia/payments/payment_schema.json
 
-## Diagrama de Componentes
-Ubicación: Bioway/Diseño/Diagrama de Componentes/Diagrama de Componentes.png
-![](https://github.com/MSCloud2130/Bioway/blob/cee1cf076fe5af85b3f3acf896728decaa1c41cc/Dise%C3%B1o/Dise%C3%B1o%20de%20Componentes/Diagrama%20de%20Componentes.png)
-
 ## Diagrama de Despliegue
+
+Al tratarse de una arquitectura de microservicios, los microservicios que componen el sistema pueden desplegarse de forma independiente. A partir de esto, existe la posibilidad de desplegar cada servicio en un nodo diferente, como se muestra en el siguiente diagrama de despliegue. No obstante, las pruebas se realizaron inicialmente desplegando todos los servicios en el mismo nodo. Más adelante se planea realizar un despliegue utilizando contenedores y orquestación.
+
 Ubicación: Bioway/Diseño/Diagrama de Despliegue/DiagramaDeDespliegue.jpg
 ![](https://github.com/MSCloud2130/Bioway/blob/cee1cf076fe5af85b3f3acf896728decaa1c41cc/Dise%C3%B1o/Diagrama%20de%20Despliegue/DiagramaDeDespliegue.jpg)
