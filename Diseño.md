@@ -3,6 +3,7 @@
 A continuación, si describe brevemente cada uno de los elementos de diseño.
 
 ## Requisitos
+Los requisitos se especificaron a través de historias de usuario. En total, se identificaron 19 historias de usuario, que cubren las funcionalidades de la aplicación tanto para clientes como para proveedores. Cabe mencionar que estas historias de usuario se especificaron suponiendo la existencia de un front-end hipotético, el cual no está incluido dentro del alcance del presente proyecto. La especificación de las historias de usuario se encuentra en el documento Bioway/Diseño/Historias de Usuario.pdf.
 
 ## Diseño de Componentes
 
