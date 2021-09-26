@@ -51,6 +51,8 @@ Se decidió utilizar MongoDB para la persistencia del sistema. Dado que el siste
 Base de datos de microservicio products.
 
 #### Colecciones
+- identity - JSON Schema en Bioway/Diseño/Persistencia/identity/user_schema.json
 - product - JSON Schema en Bioway/Diseño/Persistencia/product/product_schema.json
+- suppliers - JSON Schema en Bioway/Diseño/Persistencia/supplier/supplier_schema.json
 
 ## Diagrama de Despliegue
