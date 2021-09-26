@@ -33,8 +33,7 @@ Dado que el sistema está dividido en varios microservicios, se realizó un diag
 
 ### Diagrama de Clases de Microservicio Identity
 Ubicación: Bioway/Diseño/Diagramas de Clases/Diagrama de Clases Microservicio Identity.PNG
-![]
-(https://github.com/MSCloud2130/Bioway/blob/79b355a32b5a0e5902eaa62783a8a61e9707f49b/Dise%C3%B1o/Diagramas%20de%20Clases/Diagrama%20de%20Clases%20Microservicio%20Identity.PNG)
+![](https://github.com/MSCloud2130/Bioway/blob/79b355a32b5a0e5902eaa62783a8a61e9707f49b/Dise%C3%B1o/Diagramas%20de%20Clases/Diagrama%20de%20Clases%20Microservicio%20Identity.PNG)
 
 ### Diagrama de Clases de Microservicio Products
 Ubicación: Bioway/Diseño/Diagramas de Clases/Diagrama de Clases Microservicio Products.png
@@ -42,8 +41,7 @@ Ubicación: Bioway/Diseño/Diagramas de Clases/Diagrama de Clases Microservicio 
 
 ### Diagrama de Clases de Microservicio Suppliers
 Ubicación: Bioway/Diseño/Diagramas de Clases/Diagrama de Clases Microservicio Suppliers.PNG
-![]
-(https://github.com/MSCloud2130/Bioway/blob/79b355a32b5a0e5902eaa62783a8a61e9707f49b/Dise%C3%B1o/Diagramas%20de%20Clases/Diagrama%20de%20Clases%20Microservicio%20Suppliers.PNG)
+![](https://github.com/MSCloud2130/Bioway/blob/79b355a32b5a0e5902eaa62783a8a61e9707f49b/Dise%C3%B1o/Diagramas%20de%20Clases/Diagrama%20de%20Clases%20Microservicio%20Suppliers.PNG)
 
 
 ## Persistencia
