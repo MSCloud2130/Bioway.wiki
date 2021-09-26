@@ -18,6 +18,8 @@ Se dividió el sistema en los siguientes componentes:
 - Microservicio Payment: Servicio REST que simula el pago de una compra.
 - API Gateway: Único punto de entrada o "fachada" del sistema. Recibe las solicitudes de los clientes y las delega a los diferentes microservicios.
 
+Adicionalmente, se incluyó el componente EurekaServer para el descubrimiento de servicios.
+
 ### API
 En la siguiente imagen se muestra un árbol que representa la jerarquía de la API (Bioway/Diseño/Diseño de Componentes/Arbol API.png). Adicionalmente, se puede consultar el documento Bioway/Diseño/Diseño de Componentes/API.pdf para conocer la descripción de cada endpoint.
 ![](https://github.com/MSCloud2130/Bioway/blob/main/Dise%C3%B1o/Dise%C3%B1o%20de%20Componentes/Arbol%20API.png?raw=true)
