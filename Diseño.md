@@ -65,6 +65,10 @@ Ubicación: Bioway/Diseño/Diagramas de Clases/Diagrama de Clases Microservicio 
 Ubicación: Bioway/Diseño/Diagramas de Clases/Diagrama de Clases Servicio-SOAP ProductSearch.png
 ![](https://github.com/MSCloud2130/Bioway/blob/088f89bccac429d721a2f8d749105d122cdd4578/Dise%C3%B1o/Diagramas%20de%20Clases/Diagrama%20de%20Clases%20Servicio-SOAP%20ProductSearch.png)
 
+### Diagrama de Clases de Servicio SOAP Purchases
+Ubicación: Bioway/Diseño/Diagramas de Clases/Diagrama de Clases Purchases.png
+![](https://github.com/MSCloud2130/Bioway/blob/main/Dise%C3%B1o/Diagramas%20de%20Clases/Diagrama%20de%20Clases%20Microservicio%20Purchases.PNG)
+
 ## Persistencia
 Se decidió utilizar MongoDB para la persistencia del sistema. Dado que el sistema está dividido en múltiples microservicios, los datos se distribuyeron de tal manera que cada microservicio maneje sus propios datos, por lo tanto, cada microservicio opera sobre una base de datos diferente. Por cada colección de las bases de datos se elaboraron un JSON Schema y un archivo JSON de una entidad de ejemplo. Las bases de datos y las colecciones utilizadas son las siguientes:
 
@@ -110,6 +114,13 @@ Base de datos de servicio payments.
 
 #### Colecciones
 - product - JSON Schema en Bioway/Diseño/Persistencia/payments/payment_schema.json
+
+
+### Base de datos purchases
+Base de datos de servicio purchases.
+
+#### Colecciones
+- product - JSON Schema en Bioway/Diseño/Persistencia/purchases/purchase_schema.json
 
 ## Diagrama de Despliegue
 
