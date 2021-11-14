@@ -43,7 +43,7 @@ Ubicación: Bioway/Diseño/Diagramas de Clases/Diagrama de Clases Microservicio 
 
 ### Diagrama de Clases de Microservicio Products
 Ubicación: Bioway/Diseño/Diagramas de Clases/Diagrama de Clases Microservicio Products.png
-![](https://github.com/MSCloud2130/Bioway/blob/645444f5747e8de2d618276ca9864f82882a65b4/Dise%C3%B1o/Diagramas%20de%20Clases/Diagrama%20de%20Clases%20Microservicio%20Products.png)
+![](https://github.com/MSCloud2130/Bioway/blob/23c4805fe8f4b032066a4b2fb74e6383b7defee0/Dise%C3%B1o/Diagramas%20de%20Clases/Diagrama%20de%20Clases%20Microservicio%20Products.png)
 
 ### Diagrama de Clases de Microservicio Suppliers
 Ubicación: Bioway/Diseño/Diagramas de Clases/Diagrama de Clases Microservicio Suppliers.PNG
