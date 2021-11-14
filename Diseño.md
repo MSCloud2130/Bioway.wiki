@@ -63,7 +63,7 @@ Ubicación: Bioway/Diseño/Diagramas de Clases/Diagrama de Clases Microservicio 
 
 ### Diagrama de Clases de Servicio SOAP ProductSearch
 Ubicación: Bioway/Diseño/Diagramas de Clases/Diagrama de Clases Servicio-SOAP ProductSearch.png
-![](https://github.com/MSCloud2130/Bioway/blob/088f89bccac429d721a2f8d749105d122cdd4578/Dise%C3%B1o/Diagramas%20de%20Clases/Diagrama%20de%20Clases%20Servicio-SOAP%20ProductSearch.png)
+![](https://github.com/MSCloud2130/Bioway/blob/7ecd379629b494904a975de391d55c877fbe1229/Dise%C3%B1o/Diagramas%20de%20Clases/Diagrama%20de%20Clases%20Servicio-SOAP%20ProductSearch.png)
 
 ### Diagrama de Clases de Servicio Purchases
 Ubicación: Bioway/Diseño/Diagramas de Clases/Diagrama de Clases Purchases.png
