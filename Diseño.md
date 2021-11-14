@@ -22,7 +22,7 @@ Se dividió el sistema en los siguientes componentes:
 Adicionalmente, se incluyó el componente EurekaServer para el descubrimiento de servicios.
 
 Ubicación: Bioway/Diseño/Diagrama de Componentes/Diagrama de Componentes.png
-![](https://github.com/MSCloud2130/Bioway/blob/d2bfff52e5d1e13cf916459a6632a73e05daa620/Dise%C3%B1o/Dise%C3%B1o%20de%20Componentes/Diagrama%20de%20Componentes.png)
+![](https://github.com/MSCloud2130/Bioway/blob/23c4805fe8f4b032066a4b2fb74e6383b7defee0/Dise%C3%B1o/Dise%C3%B1o%20de%20Componentes/Diagrama%20de%20Componentes.png)
 
 ### API
 En la siguiente imagen se muestra un árbol que representa la jerarquía de la API (Bioway/Diseño/Diseño de Componentes/Arbol API.png). Adicionalmente, se puede consultar el documento Bioway/Diseño/Diseño de Componentes/API.pdf para conocer la descripción de cada endpoint.
