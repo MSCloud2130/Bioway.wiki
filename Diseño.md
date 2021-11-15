@@ -128,7 +128,7 @@ Base de datos de servicio purchases.
 
 ## Diagrama de Despliegue
 
-Al tratarse de una arquitectura de microservicios, los microservicios que componen el sistema pueden desplegarse de forma independiente. A partir de esto, existe la posibilidad de desplegar cada servicio en un nodo diferente, como se muestra en el siguiente diagrama de despliegue. No obstante, las pruebas se realizaron inicialmente desplegando todos los servicios en el mismo nodo. Más adelante se planea realizar un despliegue utilizando contenedores y orquestación.
+Al tratarse de una arquitectura de microservicios, los microservicios que componen el sistema pueden desplegarse de forma independiente. A partir de esto, cada servicio y base de datos se desplegaron en un contenedor de docker para cada uno de ellos como se muestra en el diagrama. La orquestación de cada uno de los contenedores se realizo con la herramienta Docker compose. 
 
 Ubicación: Bioway/Diseño/Diagrama de Despliegue/DiagramaDeDespliegue.png
 ![](https://github.com/MSCloud2130/Bioway/blob/d3c3123b13653e1e4c030efc41ce6a224d53b1e4/Dise%C3%B1o/Diagrama%20de%20Despliegue/DiagramaDeDespliegue.png)
